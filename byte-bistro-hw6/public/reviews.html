@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zinger Pizza - Reviews</title>
+    <link rel="stylesheet" href="styles/style.css">
+    <link rel="stylesheet" href="styles/style-custom-awaism.css">
+    <script src="scripts/reviews.js" defer></script>
+</head>
+<body>
+    <header>
+        <h1>Zinger Pizza</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="menu.html">Menu</a></li>
+                <li><a href="menu-order.html">Order</a></li>
+                <li><a class="active" href="reviews.html">Reviews</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h2>Customer Reviews</h2>
+
+        <div class="reviews-layout">
+
+            <div id="reviewList"></div>
+
+            <section class="review-form-section">
+                <form id="reviewForm">
+                    <fieldset>
+                        <legend>Leave a Review</legend>
+
+                        <label for="name">Name:</label>
+                        <input type="text" id="name" name="name" placeholder="Jane Doe" required>
+
+                        <label for="city">City:</label>
+                        <select id="city" name="city" required>
+                            <option value="New York">New York</option>
+                            <option value="Phoenix">Phoenix</option>
+                            <option value="Seattle">Seattle</option>
+                        </select>
+
+                        <label for="rating">Rating:</label>
+                        <select id="rating" name="rating" required>
+                            <option value="5">★★★★★ (5)</option>
+                            <option value="4">★★★★ (4)</option>
+                            <option value="3">★★★ (3)</option>
+                            <option value="2">★★ (2)</option>
+                            <option value="1">★ (1)</option>
+                        </select>
+
+                        <label for="title">Review Title:</label>
+                        <input type="text" id="title" name="title" placeholder="Best pizza ever!" required>
+
+                        <label for="comment">Comment:</label>
+                        <textarea id="comment" name="comment" required></textarea>
+
+                        <button type="submit">Submit Review</button>
+                    </fieldset>
+                </form>
+            </section>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Zinger Pizza. All rights reserved.</p>
+        <p>Created by: Mahad Awais</p>
+    </footer>
+</body>
+</html>

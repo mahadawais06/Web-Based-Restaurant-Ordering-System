@@ -1,0 +1,32 @@
+/* Styles for Weather Display */
+.weather-display {
+    text-align: center;
+    margin-top: 1rem;
+}
+
+/* Size and center the weather icon */
+#weather-icon {
+    width: 60px;
+    max-width: 60px;
+    margin: 0 auto;
+}
+
+/* Make the temperature large and easy to read */
+#temperature {
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+/* Bold the bistro and patio status messages */
+#bistro-status,
+#patio-status {
+    font-weight: bold;
+    margin-top: 0.5rem;
+}
+
+/* Center the address label above the map */
+.map-label {
+    text-align: center;
+    font-weight: bold;
+    margin-bottom: 0.5rem;
+}

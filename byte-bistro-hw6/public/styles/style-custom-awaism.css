@@ -1,0 +1,146 @@
+#entree-table {
+    border: 2px solid #b3201a;
+    padding: 8px;
+    background-color: #fff3e0;
+}
+
+#beverage-table {
+    background-color: #e8f1f8;
+}
+
+#dessert-table {
+    background-color: #fdeef2;
+}
+
+.dessert-img {
+    width: 100px;
+    border-radius: 10px;
+    margin: 6px 0;
+}
+
+fieldset {
+    border: 2px solid #b3201a;
+    padding: 15px;
+    margin-bottom: 20px;
+}
+
+legend {
+    font-weight: bold;
+    color: #b3201a;
+}
+
+input[type="text"],
+select,
+textarea {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    margin-bottom: 10px;
+}
+
+nav ul {
+    list-style-type: none;
+    overflow: hidden;
+    border: 1px solid #b3201a;
+    background-color: #b3201a;
+}
+
+nav li {
+    float: left;
+}
+
+nav li a {
+    display: block;
+    color: white;
+    text-align: center;
+    padding: 12px 16px;
+    text-decoration: none;
+}
+
+nav li a:hover:not(.active) {
+    background-color: #7a1511;
+}
+
+nav li a.active {
+    color: white;
+    background-color: #3a3a3a;
+}
+
+.active:hover {
+    background-color: #1f1f1f;
+}
+
+.info-container {
+    display: flex;
+    gap: 2rem;
+    align-items: flex-start;
+}
+
+.hours-display {
+    flex: 1;
+    padding: 1rem;
+}
+
+.map-display {
+    flex: 2;
+}
+
+.city-map {
+    display: block;
+    margin: 0 auto;
+    width: 100%;
+    max-width: 400px;
+    border-radius: 6px;
+    transition: transform 0.3s ease;
+}
+
+.city-map:hover {
+    transform: scale(1.05);
+}
+
+.map-box {
+    border: 2px solid #ccc;
+    padding: 1rem;
+    margin: 1rem auto 0 auto;
+    background-color: #fff3e0;
+    border-radius: 10px;
+    max-width: 450px;
+}
+
+.map-display label {
+    margin-right: 1rem;
+    display: inline-block;
+    margin-bottom: 0.5rem;
+}
+
+article {
+    margin-bottom: 1.5rem;
+    padding: 1rem;
+    border: 1px solid #ccc;
+}
+
+.review-stars {
+    font-size: 1.3em;
+    color: goldenrod;
+    letter-spacing: 0.1em;
+}
+/* HW6: Two-column reviews page, reviews on the left and form on the right */
+.reviews-layout {
+    display: flex;
+    gap: 2rem;
+    align-items: flex-start;
+}
+
+#reviewList {
+    flex: 2;
+}
+
+.review-form-section {
+    flex: 1;
+    position: sticky;
+    top: 1rem;
+}
+
+.review-box hr {
+    display: none;
+}

@@ -1,0 +1,23 @@
+[
+  {
+    "name": "Alex",
+    "city": "New York",
+    "rating": 5,
+    "title": "The best pizza in the CITY!",
+    "comment": "The Margherita Pizza was fresh and the crust was perfectly crisp. Our order arrived hot and fast."
+  },
+  {
+    "name": "Jordan",
+    "city": "Phoenix",
+    "rating": 4,
+    "title": "Creamy and Tangy",
+    "comment": "The Chicken Alfredo Pasta was rich and generous. The Tiramisu was the perfect way to end the meal."
+  },
+  {
+    "name": "Sam",
+    "city": "Seattle",
+    "rating": 5,
+    "title": "Price Friendly",
+    "comment": "The Garlic Knots are a must if you are on a budget, and the prices are very fair. I will definitely be back."
+  }
+]

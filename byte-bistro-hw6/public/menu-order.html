@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zinger Pizza - Order</title>
+    <link rel="stylesheet" href="styles/style.css">
+    <link rel="stylesheet" href="styles/style-custom-awaism.css">
+    <link rel="stylesheet" href="styles/style-menu-awaism.css">
+    <script src="scripts/process-orders.js" defer></script>
+    <script src="scripts/menu-interact.js" defer></script>
+</head>
+<body>
+    <header>
+        <h1>Zinger Pizza</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="menu.html">Menu</a></li>
+                <li><a class="active" href="menu-order.html">Order</a></li>
+                <li><a href="reviews.html">Reviews</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <div class="main-layout">
+
+            <section class="menu-section">
+                <h2>Entrées</h2>
+                <section class="menu-grid entree-grid">
+                    <div class="menu-item" data-category="entree" data-name="Margherita Pizza" data-price="11.99">
+                        <img src="images/margherita-pizza.jpeg" alt="Margherita Pizza">
+                        <h3>Margherita Pizza</h3>
+                        <p>Classic pizza with fresh mozzarella and basil</p>
+                        <p class="price">$11.99</p>
+                        <div class="input-controls">
+                            <input type="number" class="qty-input" min="1" style="display: none;">
+                            <button type="button" class="confirm-btn" style="display: none;">✔</button>
+                            <button type="button" class="remove-btn" style="display: none;">✖</button>
+                        </div>
+                    </div>
+
+                    <div class="menu-item" data-category="entree" data-name="Chicken Alfredo Pasta" data-price="12.99">
+                        <img src="images/chicken-alfredo-pasta.jpeg" alt="Chicken Alfredo Pasta">
+                        <h3>Chicken Alfredo Pasta</h3>
+                        <p>Italian fettuccine pasta with creamy Alfredo sauce</p>
+                        <p class="price">$12.99</p>
+                        <div class="input-controls">
+                            <input type="number" class="qty-input" min="1" style="display: none;">
+                            <button type="button" class="confirm-btn" style="display: none;">✔</button>
+                            <button type="button" class="remove-btn" style="display: none;">✖</button>
+                        </div>
+                    </div>
+
+                    <div class="menu-item" data-category="entree" data-name="Chicken Parm Pizza" data-price="14.99">
+                        <img src="images/chicken-parm-pizza.jpeg" alt="Chicken Parm Pizza">
+                        <h3>Chicken Parm Pizza</h3>
+                        <p>Grilled chicken, marinara sauce, and mozzarella cheese</p>
+                        <p class="price">$14.99</p>
+                        <div class="input-controls">
+                            <input type="number" class="qty-input" min="1" style="display: none;">
+                            <button type="button" class="confirm-btn" style="display: none;">✔</button>
+                            <button type="button" class="remove-btn" style="display: none;">✖</button>
+                        </div>
+                    </div>
+
+                    <div class="menu-item" data-category="entree" data-name="Garlic Knots" data-price="5.99">
+                        <img src="images/garlic-knots.jpeg" alt="Garlic Knots">
+                        <h3>Garlic Knots</h3>
+                        <p>Fresh baked knots with garlic butter and parmesan</p>
+                        <p class="price">$5.99</p>
+                        <div class="input-controls">
+                            <input type="number" class="qty-input" min="1" style="display: none;">
+                            <button type="button" class="confirm-btn" style="display: none;">✔</button>
+                            <button type="button" class="remove-btn" style="display: none;">✖</button>
+                        </div>
+                    </div>
+                </section>
+
+                <h2>Beverages</h2>
+                <section class="menu-grid beverage-grid">
+                    <div class="menu-item" data-category="beverage" data-name="Jarritos" data-price="3.99">
+                        <h3>Jarritos</h3>
+                        <p>12.5 oz</p>
+                        <p class="price">$3.99</p>
+                        <div class="input-controls">
+                            <input type="number" class="qty-input" min="1" style="display: none;">
+                            <button type="button" class="confirm-btn" style="display: none;">✔</button>
+                            <button type="button" class="remove-btn" style="display: none;">✖</button>
+                        </div>
+                    </div>
+
+                    <div class="menu-item" data-category="beverage" data-name="Lemonsoda" data-price="2.99">
+                        <h3>Lemonsoda</h3>
+                        <p>12 oz</p>
+                        <p class="price">$2.99</p>
+                        <div class="input-controls">
+                            <input type="number" class="qty-input" min="1" style="display: none;">
+                            <button type="button" class="confirm-btn" style="display: none;">✔</button>
+                            <button type="button" class="remove-btn" style="display: none;">✖</button>
+                        </div>
+                    </div>
+
+                    <div class="menu-item" data-category="beverage" data-name="Water" data-price="1.00">
+                        <h3>Water</h3>
+                        <p>16 oz</p>
+                        <p class="price">$1.00</p>
+                        <div class="input-controls">
+                            <input type="number" class="qty-input" min="1" style="display: none;">
+                            <button type="button" class="confirm-btn" style="display: none;">✔</button>
+                            <button type="button" class="remove-btn" style="display: none;">✖</button>
+                        </div>
+                    </div>
+                </section>
+
+                <h2>Desserts</h2>
+                <section class="menu-grid dessert-grid">
+                    <div class="menu-item" data-category="dessert" data-name="Tiramisu" data-price="7.99">
+                        <img src="images/tiramisu.jpeg" alt="Tiramisu">
+                        <h3>Tiramisu</h3>
+                        <p>Coffee soaked lady fingers</p>
+                        <p class="price">$7.99</p>
+                        <div class="input-controls">
+                            <input type="number" class="qty-input" min="1" style="display: none;">
+                            <button type="button" class="confirm-btn" style="display: none;">✔</button>
+                            <button type="button" class="remove-btn" style="display: none;">✖</button>
+                        </div>
+                    </div>
+
+                    <div class="menu-item" data-category="dessert" data-name="Cannoli" data-price="4.99">
+                        <img src="images/cannoli.jpeg" alt="Cannoli">
+                        <h3>Cannoli</h3>
+                        <p>Classic Italian pastry filled with sweet ricotta cheese</p>
+                        <p class="price">$4.99</p>
+                        <div class="input-controls">
+                            <input type="number" class="qty-input" min="1" style="display: none;">
+                            <button type="button" class="confirm-btn" style="display: none;">✔</button>
+                            <button type="button" class="remove-btn" style="display: none;">✖</button>
+                        </div>
+                    </div>
+
+                    <div class="menu-item" data-category="dessert" data-name="Gelato" data-price="4.99">
+                        <img src="images/gelato.jpeg" alt="Gelato">
+                        <h3>Gelato</h3>
+                        <p>Italian-style ice cream available in various flavors</p>
+                        <p class="price">$4.99</p>
+                        <div class="input-controls">
+                            <input type="number" class="qty-input" min="1" style="display: none;">
+                            <button type="button" class="confirm-btn" style="display: none;">✔</button>
+                            <button type="button" class="remove-btn" style="display: none;">✖</button>
+                        </div>
+                    </div>
+                </section>
+            </section>
+
+            <aside class="side-bar">
+
+                <section class="live-order">
+                    <h2>Live Order</h2>
+
+                    <h3>Entrées</h3>
+                    <ul id="entree-list"></ul>
+
+                    <h3>Beverages</h3>
+                    <ul id="beverage-list"></ul>
+
+                    <h3>Desserts</h3>
+                    <ul id="dessert-list"></ul>
+                </section>
+
+                <section class="receipt">
+                    <h2>Receipt Preview</h2>
+
+                    <pre id="receiptOutput"></pre>
+
+                    <button type="button" id="previewBtn">Preview Receipt</button>
+                </section>
+
+                <section class="order-form-section">
+                    <form id="order-form" action="menu-order.php" method="post" target="_blank">
+
+                        <fieldset>
+                            <legend>Customer Info</legend>
+
+                            <label for="customerName">Name:</label>
+                            <input type="text" id="customerName" name="customerName" placeholder="Jane Doe" required>
+
+                            <label for="phone">Phone Number:</label>
+                            <input type="tel" id="phone" name="phone" placeholder="541-123-4567">
+                        </fieldset>
+
+                        <fieldset>
+                            <legend>City</legend>
+
+                            <label>
+                                <input type="radio" name="city" value="New York" checked>
+                                New York
+                            </label>
+                            <label>
+                                <input type="radio" name="city" value="Phoenix">
+                                Phoenix
+                            </label>
+                            <label>
+                                <input type="radio" name="city" value="Seattle">
+                                Seattle
+                            </label>
+                        </fieldset>
+
+                        <fieldset>
+                            <legend>Add-ons</legend>
+
+                            <label>
+                                <input type="checkbox" name="addOns" value="Extra Cheese" data-price="1.50">
+                                Extra Cheese (+$1.50)
+                            </label>
+                            <label>
+                                <input type="checkbox" name="addOns" value="Chili Flakes" data-price="1.00">
+                                Chili Flakes (+$1.00)
+                            </label>
+                        </fieldset>
+
+                        <fieldset>
+                            <legend>Dining Method</legend>
+
+                            <label>
+                                <input type="radio" name="diningMethod" value="pickup" checked>
+                                Pickup
+                            </label>
+                            <label>
+                                <input type="radio" name="diningMethod" value="delivery">
+                                Delivery
+                            </label>
+                            <label>
+                                <input type="radio" name="diningMethod" value="eat-in">
+                                Eat-in
+                            </label>
+                        </fieldset>
+
+                        <label for="tipPercent">Tip:</label>
+                        <select id="tipPercent" name="tipPercent">
+                            <option value="0">No tip</option>
+                            <option value="10">10%</option>
+                            <option value="15" selected>15%</option>
+                            <option value="18">18%</option>
+                            <option value="20">20%</option>
+                            <option value="25">25%</option>
+                        </select>
+
+                        <input type="hidden" name="orderJson" id="orderJson" value="[]">
+                        <input type="hidden" name="taxRate" id="taxRate" value="0">
+
+                        <button type="submit">Place Order</button>
+                    </form>
+                </section>
+
+            </aside>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Zinger Pizza. All rights reserved.</p>
+        <p>Created by: Mahad Awais</p>
+    </footer>
+</body>
+</html>
